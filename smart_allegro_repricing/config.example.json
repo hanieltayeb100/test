@@ -1,0 +1,23 @@
+{
+  "database_url": "sqlite:///data/repricer.db",
+  "allegro": {
+    "client_id": "YOUR_ALLEGRO_CLIENT_ID",
+    "client_secret": "YOUR_ALLEGRO_CLIENT_SECRET",
+    "refresh_token": "YOUR_ALLEGRO_REFRESH_TOKEN",
+    "base_url": "https://api.allegro.pl",
+    "api_marketplace": "allegro-pl"
+  },
+  "pricing": {
+    "currency": "PLN",
+    "undercut_amount": 0.05,
+    "conservative_markup": 0.02,
+    "high_margin_markup": 0.05,
+    "random_delta_min": -0.03,
+    "random_delta_max": 0.03,
+    "min_update_interval_sec": 600
+  },
+  "worker": {
+    "poll_interval_sec": 300,
+    "batch_size": 50
+  }
+}
