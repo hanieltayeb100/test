@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Allegro Repricer</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #ddd; padding: 8px; }
+    th { background: #f2f2f2; text-align: left; }
+    nav a { margin-right: 12px; }
+    .btn { background: #0d6efd; color: #fff; border: none; padding: 6px 10px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Smart Allegro Repricing Dashboard</h1>
+  <nav>
+    <a href="{{ url_for('dashboard.products') }}">Products</a>
+    <a href="{{ url_for('dashboard.logs') }}">Logs</a>
+  </nav>
+  <hr>
+  {% block content %}{% endblock %}
+</body>
+</html>

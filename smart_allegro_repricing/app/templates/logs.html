@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Price Logs</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Product ID</th>
+      <th>Old Price</th>
+      <th>New Price</th>
+      <th>Reason</th>
+      <th>Timestamp</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for log in entries %}
+      <tr>
+        <td>{{ log.product_id }}</td>
+        <td>{{ '%.2f'|format(log.old_price) }}</td>
+        <td>{{ '%.2f'|format(log.new_price) }}</td>
+        <td>{{ log.reason }}</td>
+        <td>{{ log.timestamp }}</td>
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
